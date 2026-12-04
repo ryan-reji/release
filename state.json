@@ -121,8 +121,10 @@
       "status": "seeded"
     },
     "b_dctTJ1RW8": {
-      "posted": [],
-      "status": "seeded"
+      "posted": [
+        "discord"
+      ],
+      "status": "posted"
     },
     "hZXn5vrFgm8": {
       "posted": [],
